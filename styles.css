@@ -68,7 +68,7 @@ button {
 .radio-buttons {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 2rem;
+  gap: 1rem;
   row-gap: 0.5rem;
 }
 .radio-buttons legend {
@@ -93,6 +93,7 @@ button {
 }
 .radio-buttons div:last-child input {
   text-align: center;
+  width: 100%;
 }
 .radio-buttons div:last-child.active {
   border: 2px solid var(--green-400);
