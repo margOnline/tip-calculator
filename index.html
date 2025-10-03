@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./index.js"></script>
+  <title>Frontend Mentor | Tip calculator app</title>
+
+</head>
+
+<body>
+  <main>
+    <header><img src="/images/logo.svg" alt="splitter"></header>
+
+    <div class="calculator">
+      <section class="form-wrapper">
+        <form action="">
+          <fieldset>
+            <label for="bill-amount">Bill</label>
+            <input type="number" id="bill-amount" name="bill-amount" value="0">
+            <div class="dollar-icon">
+              <img src="./images/icon-dollar.svg" alt="dollar sign" />
+            </div>
+          </fieldset>
+          <fieldset class="radio-buttons">
+            <legend>Select tip %</legend>
+            <div>
+              <label for="five-percent">5%
+                <input type="radio" id="five-percent" name="tip-percent" value="5" aria-checked="false" />
+              </label>
+            </div>
+            <div>
+              <label for="ten-percent">10%
+                <input type="radio" id="ten-percent" name="tip-percent" value="10" aria-checked="false" />
+              </label>
+            </div>
+            <div>
+              <label for="fifteen-percent">15%
+                <input type="radio" id="fifteen-percent" name="tip-percent" value="15" aria-checked="false" />
+              </label>
+            </div>
+            <div>
+              <label for="twenty-five-percent">25%
+                <input type="radio" id="twenty-five-percent" name="tip-percent" value="25" aria-checked="false" />
+              </label>
+            </div>
+            <div>
+              <label for="fifty-percent">50%
+                <input type="radio" id="fifty-percent" name="tip-percent" value="50" aria-checked="false" />
+              </label>
+            </div>
+            <div>
+              <input type="number" placeholder="Custom" id="custom" name="custom-tip-percent" value="0" />
+            </div>
+          </fieldset>
+          <fieldset class="num-of-people">
+            <label for="num-of-people">Number of people <span class="error-message" aria-hidden="true"></span></label>
+            <input type="number" id="num-of-people" name="num-of-people" value="0">
+            <div class="person-icon">
+              <img src="./images/icon-person.svg" alt="person icon" />
+            </div>
+          </fieldset>
+        </form>
+      </section>
+      <section class="amounts-wrapper">
+        <div class="amounts">
+          <div class="heading">
+            <h2>Tip Amount</h2>
+            <p>/ person</p>
+          </div>
+          <div id="tip-amount">$0.00</div>
+        </div>
+        <div class="amounts">
+          <div class="heading">
+            <h2>Total</h2>
+            <p>/ person</p>
+          </div>
+          <div id="total-amount">$0.00</div>
+        </div>
+        <button type="reset" class="reset-btn" disabled aria-disabled="true">Reset</button>
+      </section>
+    </div>
+  </main>
+</body>
+
+</html>
